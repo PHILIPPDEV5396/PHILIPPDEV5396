@@ -2,13 +2,14 @@
 
 Hi, I'm **Philipp** 👋 — an IT systems-integration apprentice (*Fachinformatiker - Systemintegration*) at **DATEV eG** in Nürnberg, Germany 🇩🇪.
 
-By day: systems integration, Linux, cloud-native.
+By day: cloud-native infrastructure, databases on Kubernetes, Linux & systems integration.
 By night: getting hardware that "isn't supported on Linux" to work anyway.
 
 - 🐧 I like the seam between software and hardware — Linux internals, USB protocols, drivers, the kernel.
-- 🤖 I build with AI in the loop. The leverage isn't the typing — it's knowing *what* to build, validating it on real hardware, and catching when the answer is wrong.
-- 🔍 My take: most "doesn't work on Linux" problems aren't *unsupported*, just *unsolved*.
+- 🤖 I build with AI in the loop — the work isn't the typing, it's understanding what the device actually wants and getting it running on real hardware.
+- 🔍 In my experience, a lot of "doesn't work on Linux" hardware isn't *unsupported* — just *unsolved* (yet).
 - 🎸 Off the keyboard: in the water, out for a run, or butchering a guitar solo.
+- 🛟 12 years as a volunteer water rescuer & paramedic with the Bavarian Red Cross (BRK).
 
 ---
 
