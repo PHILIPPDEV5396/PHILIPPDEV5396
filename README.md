@@ -8,7 +8,7 @@ By night: getting hardware that "isn't supported on Linux" to work anyway.
 - 🐧 I like the seam between software and hardware — Linux internals, USB protocols, drivers, the kernel.
 - 🤖 I build with AI in the loop — the work isn't the typing, it's understanding what the device actually wants and getting it running on real hardware.
 - 🔍 In my experience, a lot of "doesn't work on Linux" hardware isn't *unsupported* — just *unsolved* (yet).
-- 🎸 Off the keyboard: in the water, out for a run, or butchering a guitar solo.
+- 🎸 Off the keyboard: out in nature, in the water, on a run, or butchering a guitar solo.
 - 🛟 Spent 12 years as a volunteer water rescuer & paramedic with the Bavarian Red Cross (BRK).
 
 ---
